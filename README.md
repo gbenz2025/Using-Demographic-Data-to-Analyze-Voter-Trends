@@ -1,5 +1,5 @@
 This research project - Conducted by Nicholas Small, Quan Pham, and Gabriel Benz - examines how demographic factors such as race, age, income, urbanization, and population change influenced shifts in U.S. county-level voting patterns between the 2020 and 
-2024 presidential elections. Using machine learning models (including random forests, k-nearest neighbors, and logistic regression), the authors developed two approaches: one to predict shifts in partisan vote margins (swings/trends) and another to predict 
+2024 presidential elections. Using machine learning models (including random forests, k-nearest neighbors, and logistic regression), the we developed two approaches: one to predict shifts in partisan vote margins (swings/trends) and another to predict 
 county-level partisan flips. The first model achieved about 70% accuracy, while the flip-based model performed better at roughly 80%, though both revealed biases due to data imbalances and county-level aggregation. Key findings highlight the importance of 
 racial composition and urbanization in predicting outcomes, while also noting the limits of demographic data alone in fully explaining voter behavior. The study concludes that more granular precinct-level data and expanded historical coverage could further 
 improve forecasting of electoral realignments
